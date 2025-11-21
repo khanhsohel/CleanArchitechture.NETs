@@ -1,0 +1,30 @@
+D:\.NET Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.deps.json
+D:\.NET Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.dll
+D:\.NET Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.pdb
+D:\.NET Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Domain_Layer.dll
+D:\.NET Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Domain_Layer.pdb
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.csproj.AssemblyReference.cache
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.AssemblyInfoInputs.cache
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.AssemblyInfo.cs
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.csproj.CoreCompileInputs.cache
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Applicat.D437B477.Up2Date
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.dll
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\refint\Application_Layer.dll
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.pdb
+D:\.NET Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\ref\Application_Layer.dll
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.deps.json
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.dll
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Application_Layer.pdb
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Domain_Layer.dll
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\bin\Debug\net8.0\Domain_Layer.pdb
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.csproj.AssemblyReference.cache
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.AssemblyInfoInputs.cache
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.AssemblyInfo.cs
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.csproj.CoreCompileInputs.cache
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Applicat.D437B477.Up2Date
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.dll
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\refint\Application_Layer.dll
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\Application_Layer.pdb
+C:\Users\sohelkhan\Projects\CleanArchitechture\Application_Layer\obj\Debug\net8.0\ref\Application_Layer.dll
